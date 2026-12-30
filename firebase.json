@@ -1,0 +1,11 @@
+{
+  "hosting": {
+    "public": "out",
+    "ignore": ["firebase.json", "**/.*"],
+    "cleanUrls": true,
+    "trailingSlash": true,
+    "redirects": [
+      { "source": "/", "destination": "/ar/", "type": 301 }
+    ]
+  }
+}
