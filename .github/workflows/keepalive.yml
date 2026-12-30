@@ -18,10 +18,10 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - name: Request the shop demo
+      - name: Request PhoEdit
         run: |
           set -euo pipefail
-          url="https://kernixjs-shop.onrender.com/"
+          url="https://phoedit.onrender.com/"
           for i in 1 2 3 4 5 6; do
             out=$(curl -sS -o /dev/null -w '%{http_code} %{time_total}' --max-time 90 "$url" || echo "000 0")
             code=${out%% *}
